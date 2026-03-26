@@ -1,1 +1,1 @@
-# cash-counting-calculator
+Here are all the generated files.
